@@ -1,0 +1,75 @@
+/* Portada de CertiSol */
+:root{--ink:#132e45;--mint:#1f64c5;--mint-dark:#1455ad;--pale:#f1f5f8;--line:#d6dfe5;--radius:6px;--muted:#526374;--shadow:none}
+.header-inner{width:min(1180px,calc(100% - 64px));padding:0;height:78px}
+.site-header nav>a:not(.button){text-transform:none;font-size:14px;letter-spacing:0}
+.button,.button:hover{background:#175bb8;color:white;border-radius:5px;font-weight:600;transform:none}
+.button:hover{background:#0d438c}
+.button-small{font-size:15px;min-height:42px}
+.button-small:before{content:"";width:16px;height:16px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2'%3E%3Cpath d='M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-3 2Q3 19 2 5q0-2 2-2Z'/%3E%3C/svg%3E")}
+.hero{padding:clamp(52px,5.6vw,92px) 0;background:linear-gradient(90deg,rgba(5,24,41,.86),rgba(8,29,44,.53) 43%,rgba(9,24,33,.06) 80%),url(assets/salon.webp) center 52%/cover}
+.hero-grid{grid-template-columns:1fr minmax(365px,39%);align-items:center;gap:5%}
+.hero h1{font-size:clamp(54px,5.6vw,82px);font-weight:550;letter-spacing:-.055em;line-height:1.02;margin-bottom:26px}
+.hero h1 em{font:italic 1.08em/1.09 Georgia,serif;letter-spacing:-.045em}
+.hero-lead{font-size:clamp(16px,1.3vw,19px);max-width:435px;line-height:1.6;text-wrap:pretty}
+.visit{display:inline-flex;align-items:center;gap:16px;color:white;font-size:15px;font-weight:550;border-bottom:1px solid #fff9;padding-bottom:4px}
+.visit span{font-size:21px}
+.visit:hover{color:white;border-color:white}
+.calculator{box-shadow:0 12px 35px #0f233522;border-radius:10px;padding:clamp(24px,2.6vw,38px)}
+.calculator h2{text-align:left;font-size:clamp(26px,2.2vw,34px);font-weight:620;letter-spacing:-.045em;margin-bottom:5px}
+.included{font-size:14px;line-height:1.55;color:var(--muted);margin:0 0 8px}
+#price-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+#price-form>*{grid-column:1/-1;min-width:0}
+#price-form label{font-size:13px;font-weight:600;margin:16px 0 6px}
+#price-form label[for=area],#area{grid-column:1}
+#price-form label[for=postal-code],#postal-code{grid-column:2}
+#price-form label[for=area],#price-form label[for=postal-code]{grid-row:3}
+#price-form :is(input,select),.contact-form-card :is(input:not([type=checkbox]),textarea){background-color:white;color:var(--ink);border:1px solid #bccbd5;border-radius:4px;font-size:16px;padding:11px 12px}
+#price-form :focus-visible,.contact-form-card :focus-visible{outline:2px solid #1764bd;outline-offset:2px}
+.price-output{flex-direction:row;justify-content:space-between;background:none;border-top:1px solid var(--line);border-radius:0;padding:16px 0 0;min-height:56px;gap:8px;flex-wrap:wrap}
+.price-output strong{font-weight:600;color:var(--ink)}
+.calculator-foot{font-size:12px}
+.section h2{font-weight:560;letter-spacing:-.045em;text-wrap:balance}
+.section h2 span{color:inherit}
+.steps-section,.testimonials,.services-section{background:white}
+.steps-grid{gap:7%}
+.steps li:before{content:counter(step,decimal-leading-zero);border:none;font-size:17px;font-weight:550;justify-content:start}
+.steps li{border-top:1px solid var(--line);padding-top:16px;gap:10px;margin-bottom:18px}
+.steps p,.reviews blockquote,.service-grid article p{font-size:15px}
+.service-grid article,.reviews figure{border:0;border-top:1px solid #bbcbd6;border-radius:0;background:transparent;padding:24px 0}
+.service-grid{gap:32px}
+.eyebrow{letter-spacing:.11em}
+.contact-form-card .checkbox-label,.form-help{font-size:12px}
+.express-section{background:#112e48}
+.express-section h2 span,.express-section .eyebrow{color:#b4dcff}
+.express-section .button{background:white;color:var(--ink)}
+.whatsapp-float{width:48px;height:48px;right:14px;bottom:14px}
+@media(max-width:850px){
+.header-inner{width:calc(100% - 44px);height:68px}
+.site-header nav{top:68px}
+.hero-grid{grid-template-columns:minmax(0,1fr) 340px;gap:22px}
+.hero h1{font-size:5.7vw}
+.calculator{padding:22px}
+.steps-grid{gap:30px}
+}
+@media(max-width:740px){
+.hero{padding:0;background:#f1f5f8}
+.hero-grid{width:100%;grid-template-columns:minmax(0,1fr);gap:0}
+.hero-copy{background:linear-gradient(90deg,#061e32e0,#061b303d),url(assets/salon.webp) center/cover;padding:38px 6% 60px}
+.hero h1{font-size:clamp(40px,10.7vw,62px);margin-bottom:16px}
+.hero-lead{font-size:16px;margin:0;max-width:370px}
+.visit{display:none}
+.calculator{width:calc(100% - 32px);max-width:550px;margin:-28px auto 34px;box-shadow:0 6px 22px #14334b0d;padding:22px 5vw}
+.included{font-size:13px}
+#price-form{column-gap:10px}
+#price-form label{font-size:12px}
+#price-form input{padding:10px 8px}
+.whatsapp-float{width:42px;height:42px;right:5px;bottom:8px}
+.steps-grid,.two-columns{grid-template-columns:1fr}
+}
+@media(max-width:355px){#price-form>*:is(label,input){grid-column:1/-1!important;grid-row:auto!important}}
+
+
+.contact-methods a{color:white;background:#175bb8;box-shadow:none;border-radius:5px;font-size:clamp(16px,1.4vw,20px);padding:14px;min-height:56px}
+.contact-methods a[data-whatsapp]{background:#12664b}
+.contact-methods a:hover{color:white;background:#132e45;transform:none}
+@media(max-width:740px){.hero-copy{background-image:linear-gradient(90deg,#061e32e8,#061b3080),url(assets/salon.webp)}}
